@@ -64,7 +64,7 @@ export default function Home() {
         </header>
 
         <div className="text-center text-sm text-muted-foreground">
-          <p>Última actualización: {loading ? <Skeleton className="h-4 w-32 inline-block" /> : renderLastUpdated()}</p>
+          <div>Última actualización: {loading ? <Skeleton className="h-4 w-32 inline-block" /> : <span>{renderLastUpdated()}</span>}</div>
         </div>
 
         {loading ? (
